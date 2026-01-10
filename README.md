@@ -1,5 +1,5 @@
 <h1>🏷️ Project Title</h1>
-<p><strong>AGENTIC-RAG-N8N-PIPELINE</strong></p>
+<p><strong>AGENTIC RAG N8N PIPELINE</strong></p>
 <p>
 A multi-tenant, production-grade Agentic Retrieval-Augmented Generation (RAG) ingestion
 pipeline built using n8n, Supabase (PostgreSQL + pgvector), and AI embeddings.
